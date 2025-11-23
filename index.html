@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MD Car Site — Home</title>
+  <meta name="description" content="MD Car Site — Elegant Netflix-style car showcase" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="Navbar.css">
+</head>
+<body>
+  <!-- Top Navigation with side-drawer hamburger (Mobile-first / Netflix-like) -->
+  <header class="topbar">
+    <div class="container nav">
+      <button id="hamburger" class="hamburger" aria-label="Open menu">☰</button>
+      <a class="brand" href="index.html"><span class="logo">MD</span><span class="brand-title">MD Car Site</span></a>
+      <nav class="nav-links" id="primaryNav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <input class="search" placeholder="Search cars, models..." aria-label="Search">
+        <button class="btn">Subscribe</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Side Drawer (appears on mobile when hamburger clicked) -->
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <button id="closeDrawer" class="close">✕</button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Full Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="drawer-footer">© <span id="yearDrawer">2025</span> MD Car Site</div>
+    </div>
+  </aside>
+
+  <!-- Hero -->
+  <section class="hero">
+    <!-- Suggested hero image: wide panoramic shot of a premium car (e.g., front 3/4 view of a Ferrari/Supercar) -->
+    <div class="backdrop" style="background-image:url('images/hero-hero-wide.jpg')"></div>
+    <div class="container hero-content">
+      <span class="kicker">NEW ARRIVALS</span>
+      <h1>Experience the drama — curated automotive cinema</h1>
+      <p class="lead">Browse categories like you browse shows. Save favorites, open immersive galleries, and enjoy smooth horizontal shelves designed for speed.</p>
+      <div class="hero-ctas">
+        <a href="gallery.html" class="btn">View Gallery</a>
+        <button class="ghost">Watch Teaser</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container maincontent">
+    <!-- Featured shelf -->
+    <section class="row">
+      <h2>Featured</h2>
+      <div class="shelf">
+        <div class="shelf-track" data-shelf="featured">
+          <!--
+            Replace these src paths with your images.
+            Suggested images for featured cards (high-res horizontal or 3:2 crops):
+            1. Lamborghini Aventador — side/front 3/4 wide shot
+            2. Ferrari SF90 — dramatic front low-angle shot
+            3. Porsche 911 Turbo S — rear three-quarter with motion blur
+            4. McLaren 720S — profile with studio lighting
+          -->
+          <article class="card"><img src="images/lmbo.webp" alt="Lamborghini Aventador - side view" data-full="images/featured-1-large.jpg"><div class="meta"><div class="title">Aventador</div><div class="sub">Supercar • 2025</div></div></article>
+          <article class="card"><img src="images/ferrari sf90.avif" alt="Ferrari SF90 - front view" data-full="images/featured-2-large.jpg"><div class="meta"><div class="title">SF90</div><div class="sub">Hybrid • 2024</div></div></article>
+          <article class="card"><img src="images/porche 911.webp" alt="Porsche 911 Turbo S - rear view" data-full="images/featured-3-large.jpg"><div class="meta"><div class="title">911 Turbo S</div><div class="sub">Sports • 2023</div></div></article>
+          <article class="card"><img src="images/Macleren 7205.webp" alt="McLaren 720S - profile" data-full="images/featured-4-large.jpg"><div class="meta"><div class="title">720S</div><div class="sub">Hypercar • 2025</div></div></article>
+        </div>
+        <div class="shelf-controls">
+          <button class="circle" data-action="prev">◀</button>
+          <button class="circle" data-action="next">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sports & Performance shelf -->
+    <section class="row">
+      <h2>Sports & Performance</h2>
+      <div class="shelf">
+        <div class="shelf-track" data-shelf="sports">
+          <!-- Suggested images: close-up action shots, cars in motion, wheel/engine details -->
+          <article class="card"><img src="images/close action 1.webp" alt="Sprint R - action" data-full="images/sport-1-large.jpg"><div class="meta"><div class="title">Sprint R</div><div class="sub">Track-tuned</div></div></article>
+          <article class="card"><img src="images/close action 2.webp" alt="Thunder V - side" data-full="images/sport-2-large.jpg"><div class="meta"><div class="title">Thunder V</div><div class="sub">Twin-turbo</div></div></article>
+          <article class="card"><img src="images/close action 3.webp" alt="Phantom Z - cockpit" data-full="images/sport-3-large.jpg"><div class="meta"><div class="title">Phantom Z</div><div class="sub">Lightweight</div></div></article>
+          <article class="card"><img src="images/close action 4.webp" alt="Razor 7 - profile" data-full="images/sport-4-large.jpg"><div class="meta"><div class="title">Razor 7</div><div class="sub">Aerodynamic</div></div></article>
+        </div>
+        <div class="shelf-controls">
+          <button class="circle" data-action="prev">◀</button>
+          <button class="circle" data-action="next">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Luxury & Sedan shelf -->
+    <section class="row">
+      <h2>Luxury & Sedan</h2>
+      <div class="shelf">
+        <div class="shelf-track" data-shelf="luxury">
+          <!-- Suggested images: studio-lit sedan shots, interior leather close-ups -->
+          <article class="card"><img src="images/sedan shot 1.webp" alt="Monarch S - front" data-full="images/lux-1-large.jpg"><div class="meta"><div class="title">Monarch S</div><div class="sub">Luxury • 2024</div></div></article>
+          <article class="card"><img src="images/sedan shot 2.webp" alt="Aurora L - interior" data-full="images/lux-2-large.jpg"><div class="meta"><div class="title">Aurora L</div><div class="sub">Executive</div></div></article>
+          <article class="card"><img src="images/sedan shot 3.webp" alt="Regal GT - evening" data-full="images/lux-3-large.jpg"><div class="meta"><div class="title">Regal GT</div><div class="sub">Comfort</div></div></article>
+        </div>
+        <div class="shelf-controls">
+          <button class="circle" data-action="prev">◀</button>
+          <button class="circle" data-action="next">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Link to full gallery page -->
+    <section class="row">
+      <h2>Full Collection</h2>
+      <p class="lead">For the complete gallery and large downloads visit the dedicated gallery page.</p>
+      <a href="gallery.html" class="btn">Open Full Gallery</a>
+    </section>
+
+  </main>
+
+  <!-- Lightbox / Modal for image preview -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button id="lightboxClose" class="close">✕</button>
+      <img src="" alt="Expanded image" id="lightboxImage">
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer">
+      <div>
+        <strong>MD Car Site</strong>
+        <div class="copyright">© <span id="year">2025</span> MD Car Site — All rights reserved.</div>
+      </div>
+      <nav class="quicklinks">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

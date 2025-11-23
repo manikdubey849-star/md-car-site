@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — MD Car Site</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="Navbar.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container nav">
+      <button id="hamburger" class="hamburger">☰</button>
+      <a class="brand" href="index.html"><span class="logo">MD</span><span class="brand-title">MD Car Site</span></a>
+      <nav class="nav-links" id="primaryNav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Drawer -->
+  <aside id="drawer" class="drawer">
+    <div class="drawer-inner">
+      <button id="closeDrawer" class="close">✕</button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Full Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="drawer-footer">© <span id="yearDrawer">2025</span> MD Car Site</div>
+    </div>
+  </aside>
+
+  <!-- Contact Hero -->
+  <section class="hero contact-hero">
+    <div class="backdrop" style="background-image:url('images/contact-hero.jpg')"></div>
+    <div class="container hero-content center">
+      <h1>Contact Us</h1>
+      <p class="lead">We’d love to hear from you. Send us a message and we’ll respond soon.</p>
+    </div>
+  </section>
+
+  <main class="container maincontent contact">
+    <section class="contact-grid">
+
+      <!-- Form -->
+      <form class="contact-form" id="contactForm">
+        <h2>Send a Message</h2>
+
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h2>Reach Us</h2>
+        <p>Have questions or collaboration ideas? Let’s talk.</p>
+        <ul>
+          <li><strong>Email:</strong> manikdubey849@gmail.com</li>
+          <li><strong>Phone:</strong> +91 8602949259</li>
+          <li><strong>Location:</strong> Jabalpur, Madhya Pradesh, India</li>
+        </ul>
+
+        <div class="social">
+          <h3>Follow Us</h3>
+          <p>Instagram | YouTube | Facebook</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Map image -->
+    <section class="map-block">
+      <img src="images/mapps.webp" alt="Our Location">
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer">
+      <div>
+        <strong>MD Car Site</strong>
+        <div>© <span id="year">2025</span> MD Car Site — All rights reserved.</div>
+      </div>
+      <nav class="quicklinks">
+        <a href="about.html">About</a>
+        <a class="active" href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

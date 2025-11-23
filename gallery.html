@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery - MD Cars</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="navbar.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Top Navigation (keeps same style as other pages) -->
+  <header class="topbar">
+    <div class="container nav">
+      <button id="hamburger" class="hamburger" aria-label="Open menu">☰</button>
+      <a class="brand" href="index.html"><span class="logo">MD</span><span class="brand-title">MD Car Site</span></a>
+      <nav class="nav-links" id="primaryNav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <input class="search" placeholder="Search cars, models..." aria-label="Search">
+        <button class="btn">Subscribe</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Side Drawer (mobile) -->
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <button id="closeDrawer" class="close">✕</button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Full Gallery</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="drawer-footer">© <span id="yearDrawer">2025</span> MD Car Site</div>
+    </div>
+  </aside>
+
+  <main class="container maincontent">
+    <section class="gallery-section">
+      <h1>Car Gallery</h1>
+      <p>Experience the ultimate collection of premium, luxury &amp; hypercars.</p>
+
+      <!--
+        IMPORTANT:
+        — Put your images in the project folder under the `images/` directory.
+        — Use the exact filenames shown below (or change filenames here to match your files).
+        — Filenames MUST be lowercase, no spaces. Use dashes (e.g. lamborghini-huracan.webp).
+      -->
+
+      <!-- ===== Supercars Row ===== -->
+      <h2>🔥 Supercars Collection</h2>
+      <section class="row shelf">
+        <div class="shelf-track" data-shelf="supercars">
+          <!-- Suggested images (3:2 or wide crops recommended) -->
+          <!-- 1) images/supercars/lamborghini-huracan.webp -->
+          <article class="card">
+            <img src="images/lambo.webp" alt="Lamborghini Huracan" data-full="images/supercars/lamborghini-huracan-large.webp">
+            <div class="meta"><div class="title">Lamborghini Huracan</div><div class="sub">Supercar</div></div>
+          </article>
+
+          <!-- 2) images/supercars/ferrari-488.webp -->
+          <article class="card">
+            <img src="images/ferrari 488.webp" alt="Ferrari 488 GTB" data-full="images/supercars/ferrari-488-large.webp">
+            <div class="meta"><div class="title">Ferrari 488</div><div class="sub">Supercar</div></div>
+          </article>
+
+          <!-- 3) images/supercars/porsche-911.webp -->
+          <article class="card">
+            <img src="images/porche 911.webp" alt="Porsche 911 Turbo S" data-full="images/supercars/porsche-911-large.webp">
+            <div class="meta"><div class="title">Porsche 911</div><div class="sub">Sports</div></div>
+          </article>
+
+          <!-- 4) images/supercars/mclaren-720s.webp -->
+          <article class="card">
+            <img src="images/Macleren 7205.webp" alt="McLaren 720S" data-full="images/supercars/mclaren-720s-large.webp">
+            <div class="meta"><div class="title">McLaren 720S</div><div class="sub">Hypercar</div></div>
+          </article>
+
+          <!-- add more cards as needed, same structure -->
+        </div>
+
+        <div class="shelf-controls">
+          <button class="circle" data-action="prev" aria-label="Scroll left">◀</button>
+          <button class="circle" data-action="next" aria-label="Scroll right">▶</button>
+        </div>
+      </section>
+
+      <!-- ===== Hypercars Row ===== -->
+      <h2>💎 Hypercars</h2>
+      <section class="row shelf">
+        <div class="shelf-track" data-shelf="hypercars">
+          <!-- Suggested images -->
+          <article class="card">
+            <img src="images/chiron.webp" alt="Bugatti Chiron" data-full="images/hypercars/bugatti-chiron-large.webp">
+            <div class="meta"><div class="title">Bugatti Chiron</div><div class="sub">Hypercar</div></div>
+          </article>
+
+          <article class="card">
+            <img src="images/jesko.webp" alt="Koenigsegg Jesko" data-full="images/hypercars/koenigsegg-jesko-large.webp">
+            <div class="meta"><div class="title">Koenigsegg Jesko</div><div class="sub">Hypercar</div></div>
+          </article>
+
+          <article class="card">
+            <img src="images/pagani.webp" alt="Pagani Huayra" data-full="images/hypercars/pagani-huayra-large.webp">
+            <div class="meta"><div class="title">Pagani Huayra</div><div class="sub">Hypercar</div></div>
+          </article>
+        </div>
+
+        <div class="shelf-controls">
+          <button class="circle" data-action="prev" aria-label="Scroll left">◀</button>
+          <button class="circle" data-action="next" aria-label="Scroll right">▶</button>
+        </div>
+      </section>
+
+      <!-- ===== SUVs Row ===== -->
+      <h2>🚙 Premium SUVs</h2>
+      <section class="row shelf">
+        <div class="shelf-track" data-shelf="suvs">
+          <article class="card">
+            <img src="images/rangerover.webp" alt="Range Rover Sport" data-full="images/suvs/range-rover-sport-large.webp">
+            <div class="meta"><div class="title">Range Rover Sport</div><div class="sub">SUV</div></div>
+          </article>
+
+          <article class="card">
+            <img src="images/gwagon.webp" alt="Mercedes G-Wagon" data-full="images/suvs/mercedes-g-wagon-large.webp">
+            <div class="meta"><div class="title">Mercedes G-Wagon</div><div class="sub">SUV</div></div>
+          </article>
+
+          <article class="card">
+            <img src="images/audiq8.webp" alt="Audi Q8" data-full="images/suvs/audi-q8-large.webp">
+            <div class="meta"><div class="title">Audi Q8</div><div class="sub">SUV</div></div>
+          </article>
+        </div>
+
+        <div class="shelf-controls">
+          <button class="circle" data-action="prev" aria-label="Scroll left">◀</button>
+          <button class="circle" data-action="next" aria-label="Scroll right">▶</button>
+        </div>
+      </section>
+
+      <!-- ===== Full Grid Preview (optional large grid) ===== -->
+      <h2>Full Grid — Browse All</h2>
+      <div class="gallery-grid">
+        <!-- Thumbnails that open the lightbox — keep filenames consistent -->
+        <article class="card"><img src="images/pop1.webp" alt="Gallery image 1" data-full="images/grid/1-large.webp"></article>
+        <article class="card"><img src="images/pop2.webp" alt="Gallery image 2" data-full="images/grid/2-large.webp"></article>
+        <article class="card"><img src="images/pop3.webp" alt="Gallery image 3" data-full="images/grid/3-large.webp"></article>
+        <article class="card"><img src="images/pop4.webp" alt="Gallery image 4" data-full="images/grid/4-large.webp"></article>
+        <article class="card"><img src="images/pop5.webp" alt="Gallery image 5" data-full="images/grid/5-large.webp"></article>
+        <article class="card"><img src="images/pop6.webp" alt="Gallery image 6" data-full="images/grid/6-large.webp"></article>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Lightbox / Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button id="lightboxClose" class="close">✕</button>
+      <img src="" alt="Expanded image" id="lightboxImage">
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer">
+      <div>
+        <strong>MD Car Site</strong>
+        <div class="copyright">© <span id="year">2025</span> MD Car Site — All rights reserved.</div>
+      </div>
+      <nav class="quicklinks">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
